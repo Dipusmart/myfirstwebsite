@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Countdown Timer</title>
+    <link rel="stylesheet" href="../myfirstwebsite/css/SetTimeCounter.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>JavaScript Timer</h1>
+    <label for="timeInput">Time (HH:MM:SS)</label>
+    <input
+        type="text"
+        id="timeInput"
+        placeholder="00:01:00"
+        value="00:01:00"
+    >
+    <div class="display" id="display">
+        00:00:00
+    </div>
+
+    <div class="buttons">
+        <button id="start" onclick="startTimer()">
+            Start
+        </button>
+        <button id="stop" onclick="stopTimer()" disabled>
+            Stop
+        </button>
+        <button id="pause" onclick="pauseTimer()" disabled>
+            Pause
+        </button>
+        <button id="resume" onclick="resumeTimer()" disabled>
+            Resume
+        </button>
+    </div>
+
+    <p class="message">
+        Countdown Timer Using setTimeout()
+    </p>
+
+</div>
+
+<script src="../myfirstwebsite/Javascript/SetTimeCounter.js"></script>
+
+</body> 
+</html>
