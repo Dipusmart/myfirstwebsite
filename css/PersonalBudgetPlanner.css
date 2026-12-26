@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e4ece2;
+    color: #114a83;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    color: #282dc1;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #1b58b5;
+    font-size: 15px;
+}
+
+/* Main Layout */
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 20px;
+}
+
+/* Sections */
+
+.input-section,
+.result-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #360e87;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin: 20px 0 10px;
+    color: #2c49b1;
+}
+
+/* Input Fields */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #3229b4;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #c90d0d;
+    box-shadow: 0 0 4px rgba(30, 54, 210, 0.3);
+}
+
+.form-group input.invalid {
+    border-color: #d33;
+}
+
+.error {
+    color: #d33;
+    font-size: 11px;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Expense Grid */
+
+.expense-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 15px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.calculate-btn {
+    flex: 1;
+    background: #1566d0;
+    color: white;
+}
+
+.calculate-btn:hover {
+    background: #0b8e14;
+}
+
+.reset-btn {
+    background: #04a4de;
+    color: #0e0808;
+}
+
+.reset-btn:hover {
+    background: #d80f12;
+}
+
+/* Result Section */
+
+.result-box {
+    border-bottom: 1px solid #e5eaf0;
+    padding: 12px 0;
+}
+
+.result-box p {
+    font-size: 13px;
+    color: #718096;
+}
+
+.result-box h3 {
+    font-size: 22px;
+    margin-top: 5px;
+    color: #18364b;
+}
+
+/* Status */
+
+.status {
+    margin-top: 20px;
+    padding: 16px;
+    border-radius: 9px;
+}
+
+.status h3 {
+    margin: 0 0 7px;
+    font-size: 15px;
+}
+
+.status p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.neutral {
+    background: #eaf2f7;
+    color: #331911;
+}
+
+.success {
+    background: #e1f5e9;
+    color: #176b43;
+}
+
+.danger {
+    background: #fde8e8;
+    color: #a83232;
+}
+
+.warning {
+    background: #fff1d6;
+    color: #805716;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #718096;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .expense-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
